@@ -1,9 +1,6 @@
 <div align="center">
 
-<a href="https://sxpanel.org"><picture>
-  <source media="(prefers-reduced-motion: no-preference)" srcset="https://raw.githubusercontent.com/sxPanel/.github/main/assets/profile-live.svg" />
-  <img src="https://raw.githubusercontent.com/sxPanel/.github/main/assets/profile-header.svg" width="100%" alt="sxPanel for FiveM and RedM | txAdmin → fxPanel → sxPanel" />
-</picture></a>
+<a href="https://sxpanel.org"><picture><source media="(prefers-reduced-motion: no-preference)" srcset="https://raw.githubusercontent.com/sxPanel/.github/main/assets/profile-live.svg" /><img src="https://raw.githubusercontent.com/sxPanel/.github/main/assets/profile-header.svg" width="100%" alt="sxPanel for FiveM and RedM | txAdmin → fxPanel → sxPanel" /></picture></a>
 
 ## A modern fork of txAdmin for FiveM and RedM
 
