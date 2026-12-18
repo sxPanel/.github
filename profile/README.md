@@ -64,7 +64,22 @@ Switching between the two? Our [sxp-fxm converter](https://github.com/sxPanel/sx
 
 ### Behind sxPanel
 
-**Snipz** · Lead developer &nbsp;&nbsp; **James** · Code review, testing & fixes &nbsp;&nbsp; **LJ** · Server testing & feature ideas
+<table>
+<tr>
+<td align="center" width="240">
+<a href="https://github.com/Snipzil"><img src="https://github.com/Snipzil.png?size=144" width="64" height="64" alt="Snipzil" /><br /><strong>@Snipzil</strong></a><br />
+<sub>Lead developer</sub>
+</td>
+<td align="center" width="240">
+<strong>James</strong><br />
+<sub>Code review, testing &amp; fixes</sub>
+</td>
+<td align="center" width="240">
+<strong>LJ</strong><br />
+<sub>Server testing &amp; feature ideas</sub>
+</td>
+</tr>
+</table>
 
 [Events API](https://sxpanel.org/docs/events-api) &nbsp; · &nbsp; [Contribute](https://github.com/sxPanel/sxpanel/blob/main/docs/CONTRIBUTING.md) &nbsp; · &nbsp; [Report a bug](https://github.com/sxPanel/sxpanel/issues) &nbsp; · &nbsp; [Release notes](https://github.com/sxPanel/sxpanel/releases)
 
