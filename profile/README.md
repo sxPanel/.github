@@ -1,41 +1,66 @@
 <div align="center">
 
-<a href="https://sxpanel.org">
-  <img src="https://raw.githubusercontent.com/sxPanel/.github/main/assets/banner.png" width="380" alt="sxPanel" />
-</a>
+<a href="https://sxpanel.org"><img src="https://raw.githubusercontent.com/sxPanel/.github/main/assets/profile-header.svg" width="100%" alt="sxPanel for FiveM and RedM | txAdmin → fxPanel → sxPanel" /></a>
 
-### Open-source server management for FiveM and RedM
+## A modern fork of txAdmin for FiveM and RedM
 
-Monitor FXServer from your browser and moderate players in-game.
+**sxPanel** is an open-source fork of **fxPanel**, itself a fork of **txAdmin**.  
+It pairs a redesigned web dashboard with an in-game admin menu and works with your existing `txData`.
 
-**[Download sxPanel](https://github.com/sxPanel/sxpanel/releases)** &nbsp; · &nbsp; **[Quick start](https://sxpanel.org/docs/quick-start)** &nbsp; · &nbsp; **[Documentation](https://sxpanel.org/docs)** &nbsp; · &nbsp; **[Discord](https://discord.gg/hUM3pQeGFc)**
+**[Download sxPanel ↗](https://github.com/sxPanel/sxpanel/releases)** &nbsp; · &nbsp; **[Quick start](https://sxpanel.org/docs/quick-start)** &nbsp; · &nbsp; **[Docs](https://sxpanel.org/docs)** &nbsp; · &nbsp; **[Source code](https://github.com/sxPanel/sxpanel)** &nbsp; · &nbsp; **[Discord](https://discord.gg/hUM3pQeGFc)**
 
 </div>
 
 ---
 
-## Running a server
+<table>
+<tr>
+<td width="50%" valign="top">
 
-| When you need to… | What you can do in sxPanel |
-| :--- | :--- |
-| **Track down lag** | Check the live console alongside CPU and memory charts, then compare tick times across resources. |
-| **Handle a player report** | Review the player's history, spectate from the web panel, or teleport to the scene in-game. |
-| **Bring on new staff** | Give moderators access to player tools while keeping console commands and server settings restricted. |
-| **Plan a restart** | Schedule recurring restarts and postpone the next one if a scene is still in progress. |
+### 🖥️ Web dashboard
 
-**Already using txAdmin?** You can keep your existing `txData` directory. Back it up before swapping the `monitor` folder in your FXServer artifacts. [Follow the setup guide →](https://sxpanel.org/docs/quick-start)
+Trace a lag spike from the live console to individual resources. Compare CPU usage, memory and tick times without leaving the dashboard.
 
-## Projects
+</td>
+<td width="50%" valign="top">
 
-- **[sxPanel](https://github.com/sxPanel/sxpanel)** houses the web panel, FXServer monitor, and in-game admin menu. If you're building a resource, the [Events API](https://sxpanel.org/docs/events-api) shows how to react to server events.
-- **[sxp-fxm](https://github.com/sxPanel/sxp-fxm)** is an offline Python tool for moving player records between sxPanel and fxManager in either direction. The default dry run previews the conversion without changing your data.
+### 🎮 In-game moderation
 
-## Get involved
+Review player history, spectate from the web or teleport to a report in-game. Capture screenshots without installing an extra resource.
 
-[Report a bug](https://github.com/sxPanel/sxpanel/issues) with your sxPanel version and steps to reproduce it. For larger changes, read the [contributing guide](https://github.com/sxPanel/sxpanel/blob/main/docs/CONTRIBUTING.md) and discuss your idea on [Discord](https://discord.gg/hUM3pQeGFc) before you start coding.
+</td>
+</tr>
+<tr>
+<td valign="top">
+
+### 🔑 Staff permissions
+
+Let moderators handle reports, warnings and bans while keeping console commands and configuration changes restricted to admins.
+
+</td>
+<td valign="top">
+
+### 📊 Community insights
+
+See when your server is busiest, track how many players return and use that history to plan events and staff coverage.
+
+</td>
+</tr>
+</table>
+
+> [!TIP]
+> **Switching from txAdmin?** Back up `txData`, then replace the `monitor` folder in your FXServer artifacts with the sxPanel build. Your existing profiles stay in place. [Read the quick start →](https://sxpanel.org/docs/quick-start)
+
+### Tools and development
+
+- **[Events API](https://sxpanel.org/docs/events-api)** — Connect your FiveM or RedM resources to sxPanel events.
+- **[sxp-fxm](https://github.com/sxPanel/sxp-fxm)** — Move player records between sxPanel and fxManager in either direction. Preview the conversion offline with a dry run.
+- **[Contributing guide](https://github.com/sxPanel/sxpanel/blob/main/docs/CONTRIBUTING.md)** — Set up a local build and discuss larger changes on [Discord](https://discord.gg/hUM3pQeGFc).
 
 ---
 
 <div align="center">
-  <sub>sxPanel is a fork of fxPanel, which was built on txAdmin. Thanks to the contributors of both projects.</sub>
+
+**[sxpanel.org](https://sxpanel.org)** &nbsp; · &nbsp; [Report a bug](https://github.com/sxPanel/sxpanel/issues) &nbsp; · &nbsp; [Release notes](https://github.com/sxPanel/sxpanel/releases)
+
 </div>
