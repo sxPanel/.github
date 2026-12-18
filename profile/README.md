@@ -13,6 +13,10 @@ Manage your server database, connection queue, resources and staff from the same
 <a href="https://github.com/sxPanel/sxpanel"><img src="https://raw.githubusercontent.com/sxPanel/.github/main/assets/source.svg" alt="Source" height="46" /></a>
 <a href="https://discord.gg/hUM3pQeGFc"><img src="https://raw.githubusercontent.com/sxPanel/.github/main/assets/discord.svg" alt="Discord" height="46" /></a>
 
+<a href="https://github.com/sxPanel/sxpanel/releases/latest"><img alt="GitHub Release" src="https://img.shields.io/github/v/release/sxPanel/sxpanel?style=flat-square&amp;label=Release&amp;labelColor=191a30&amp;color=8954ed" /></a>
+<a href="https://github.com/sxPanel/sxpanel/releases"><img alt="GitHub Downloads" src="https://img.shields.io/github/downloads/sxPanel/sxpanel/total?style=flat-square&amp;label=Downloads&amp;labelColor=191a30&amp;color=2868db" /></a>
+<a href="https://github.com/sxPanel/sxpanel/stargazers"><img alt="GitHub Stars" src="https://img.shields.io/github/stars/sxPanel/sxpanel?style=flat-square&amp;label=Stars&amp;labelColor=191a30&amp;color=d62d75" /></a>
+
 </div>
 
 ## Panel preview
@@ -29,35 +33,39 @@ Manage your server database, connection queue, resources and staff from the same
 
 | Server management | What you can do |
 | :--- | :--- |
-| **[MySQL & MariaDB](https://sxpanel.org/docs/database)** | Connect through your existing `mysql_connection_string`. Search rows, inspect table structure and run SQL. Give staff read-only access or allow them to insert, edit and delete records. |
-| **[Queue & reserved slots](https://sxpanel.org/docs/settings/queue)** | Set priority by Discord role and reserve slots for specific groups. Keep whitelist approval separate from queue priority. |
-| **[Resource manager](https://sxpanel.org/docs/resources)** | Start, stop and restart resources or edit their config files from the browser or in-game. Each save keeps a backup and records who made the change. |
-| **[Updates & restarts](https://sxpanel.org/docs/updating)** | Update sxPanel and FXServer artifacts from the dashboard. Schedule recurring restarts and postpone the next one without changing the regular schedule. |
-| **[Addons](https://sxpanel.org/docs/addons)** | Add dashboard widgets, sidebar pages and Discord commands without maintaining a custom fork. Review each addon's permissions before enabling it. |
+| **[MySQL & MariaDB](https://sxpanel.org/docs/database)** | Browse your server’s tables, search rows and run SQL. Grant read-only access or allow edits with separate permissions. |
+| **[Queue & reserved slots](https://sxpanel.org/docs/settings/queue)** | Give Discord roles queue priority or reserved slots. Set whitelist rules separately. |
+| **[Resource manager](https://sxpanel.org/docs/resources)** | Restart resources and edit configs on the web or in-game. Each save creates a backup and logs who made the change. |
+| **[Updates & restarts](https://sxpanel.org/docs/updating)** | Update sxPanel and FXServer artifacts, schedule recurring restarts or postpone a single restart. |
+| **[Addons](https://sxpanel.org/docs/addons)** | Approve permissions for addons that bring new widgets, pages and Discord commands to your server. |
 
 | Community & staff | What you can do |
 | :--- | :--- |
-| **[Reports & tickets](https://sxpanel.org/docs/reports)** | Claim, assign and resolve reports from the panel or Discord. Keep private staff notes, follow each ticket's history and review player feedback. |
-| **[Discord integration](https://sxpanel.org/docs/discord-commands)** | Publish a live server status embed, manage bans and whitelist requests with slash commands, and route chat, combat and connection logs to separate channels. |
-| **Player management** | Review aliases, playtime, tags, notes and past punishments in one profile. Spectate from the browser or request a screenshot without installing `screenshot-basic`. |
-| **Staff access** | Choose from 40+ permissions, apply presets and review individual admin activity. Give moderators access to reports while keeping SQL writes and server configuration restricted. |
-| **[Retention & player drops](https://sxpanel.org/docs/insights)** | Compare 1, 7 and 30-day return rates and peak hours. Separate normal disconnects from crashes, timeouts and kicks when investigating a sudden drop in players. |
+| **[Reports & tickets](https://sxpanel.org/docs/reports)** | Assign and resolve tickets in the panel or Discord. Review private staff notes, ticket history and player feedback. |
+| **[Discord integration](https://sxpanel.org/docs/discord-commands)** | Publish live status, manage bans and whitelists with slash commands, and route logs to dedicated channels. |
+| **Player management** | Check aliases, playtime and punishments. Spectate from the browser or capture screenshots without `screenshot-basic`. |
+| **Staff access** | Use presets or choose from 40+ permissions. Audit individual actions and restrict access to SQL and server settings. |
+| **[Retention & player drops](https://sxpanel.org/docs/insights)** | Compare 1, 7 and 30-day return rates and peak hours. See which disconnects were crashes, timeouts or kicks. |
 
 [Explore all features →](https://sxpanel.org/docs/features)
 
 > [!TIP]
 > **Moving from txAdmin?** Back up `txData` first. sxPanel carries over admin accounts, permissions, player history, bans and whitelist entries. [See what transfers and how to roll back →](https://sxpanel.org/docs/migrating-from-txadmin)
 
-### Tools and development
+## Another panel we recommend
 
-- **[Events API](https://sxpanel.org/docs/events-api)** — Connect your FiveM or RedM resources to sxPanel events.
-- **[sxp-fxm](https://github.com/sxPanel/sxp-fxm)** — Move player records between sxPanel and fxManager in either direction. Preview the conversion offline with a dry run.
-- **[Contributing guide](https://github.com/sxPanel/sxpanel/blob/main/docs/CONTRIBUTING.md)** — Set up a local build and discuss larger changes on [Discord](https://discord.gg/hUM3pQeGFc).
+**[fxManager](https://fxmanager.dev/)** is a FiveM and RedM panel worth checking out if you want to track server tick rates, investigate player disconnects and manage resources from your browser. [View on GitHub ↗](https://github.com/fxManagerProject/fxManager)
+
+Switching between the two? Our [sxp-fxm converter](https://github.com/sxPanel/sxp-fxm) moves player records in either direction. Preview the changes offline with a dry run.
 
 ---
 
 <div align="center">
 
-**[sxpanel.org](https://sxpanel.org)** &nbsp; · &nbsp; [Report a bug](https://github.com/sxPanel/sxpanel/issues) &nbsp; · &nbsp; [Release notes](https://github.com/sxPanel/sxpanel/releases)
+### Behind sxPanel
+
+**Snipz** · Lead developer &nbsp;&nbsp; **James** · Code review, testing & fixes &nbsp;&nbsp; **LJ** · Server testing & feature ideas
+
+[Events API](https://sxpanel.org/docs/events-api) &nbsp; · &nbsp; [Contribute](https://github.com/sxPanel/sxpanel/blob/main/docs/CONTRIBUTING.md) &nbsp; · &nbsp; [Report a bug](https://github.com/sxPanel/sxpanel/issues) &nbsp; · &nbsp; [Release notes](https://github.com/sxPanel/sxpanel/releases)
 
 </div>
