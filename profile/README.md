@@ -1,55 +1,41 @@
 <div align="center">
 
-<br />
-
 <a href="https://sxpanel.org">
-  <img src="../assets/banner.png" alt="sxPanel" width="560" />
+  <img src="https://raw.githubusercontent.com/sxPanel/.github/main/assets/banner.png" width="380" alt="sxPanel" />
 </a>
 
-### Your server. Your community. Your control.
+### Open-source server management for FiveM and RedM
 
-A web panel &amp; in-game menu for managing and monitoring your **FiveM / RedM** server.
+Monitor FXServer from your browser and moderate players in-game.
 
-<p>
-  <a href="https://sxpanel.org"><b>Website</b></a> &nbsp;&nbsp;&middot;&nbsp;&nbsp;
-  <a href="https://github.com/sxPanel/sxpanel"><b>Explore sxPanel</b></a> &nbsp;&nbsp;&middot;&nbsp;&nbsp;
-  <a href="https://discord.gg/hUM3pQeGFc"><b>Join the Discord</b></a>
-</p>
-
-<br />
+**[Download sxPanel](https://github.com/sxPanel/sxpanel/releases)** &nbsp; · &nbsp; **[Quick start](https://sxpanel.org/docs/quick-start)** &nbsp; · &nbsp; **[Documentation](https://sxpanel.org/docs)** &nbsp; · &nbsp; **[Discord](https://discord.gg/hUM3pQeGFc)**
 
 </div>
 
 ---
 
-### Behind every great server.
+## Running a server
 
-Keep an eye on performance, manage your players, and take action from the web or in-game. sxPanel brings the everyday work of running a community into one place.
-
-| See what's happening | Stay in control | Know your community |
-| :--- | :--- | :--- |
-| Live console, performance charts, and per-resource statistics. | In-game tools, player moderation, and granular admin permissions. | Player history, retention insights, and Discord integration. |
-
-### Built here. Open to you.
-
-| Project | What it does |
+| When you need to… | What you can do in sxPanel |
 | :--- | :--- |
-| **[sxpanel](https://github.com/sxPanel/sxpanel)** | The web panel and in-game menu at the heart of sxPanel. |
-| **[sxp-fxm](https://github.com/sxPanel/sxp-fxm)** | Convert data between sxPanel and fxManager, in either direction. |
+| **Track down lag** | Check the live console alongside CPU and memory charts, then compare tick times across resources. |
+| **Handle a player report** | Review the player's history, spectate from the web panel, or teleport to the scene in-game. |
+| **Bring on new staff** | Give moderators access to player tools while keeping console commands and server settings restricted. |
+| **Plan a restart** | Schedule recurring restarts and postpone the next one if a scene is still in progress. |
 
-### Make it yours. Make it better.
+**Already using txAdmin?** You can keep your existing `txData` directory. Back it up before swapping the `monitor` folder in your FXServer artifacts. [Follow the setup guide →](https://sxpanel.org/docs/quick-start)
 
-Found a bug? [Open an issue](https://github.com/sxPanel/sxpanel/issues). Have an idea or want to contribute? [Meet us on Discord](https://discord.gg/hUM3pQeGFc) and help shape what comes next.
+## Projects
+
+- **[sxPanel](https://github.com/sxPanel/sxpanel)** houses the web panel, FXServer monitor, and in-game admin menu. If you're building a resource, the [Events API](https://sxpanel.org/docs/events-api) shows how to react to server events.
+- **[sxp-fxm](https://github.com/sxPanel/sxp-fxm)** is an offline Python tool for moving player records between sxPanel and fxManager in either direction. The default dry run previews the conversion without changing your data.
+
+## Get involved
+
+[Report a bug](https://github.com/sxPanel/sxpanel/issues) with your sxPanel version and steps to reproduce it. For larger changes, read the [contributing guide](https://github.com/sxPanel/sxpanel/blob/main/docs/CONTRIBUTING.md) and discuss your idea on [Discord](https://discord.gg/hUM3pQeGFc) before you start coding.
 
 ---
 
 <div align="center">
-
-<sub>Built on the work of txAdmin and fxPanel. Carried forward by sxPanel.</sub>
-
-<br />
-<br />
-
-<a href="https://github.com/orgs/sxPanel/repositories">Explore all repositories &rarr;</a>
-
+  <sub>sxPanel is a fork of fxPanel, which was built on txAdmin. Thanks to the contributors of both projects.</sub>
 </div>
