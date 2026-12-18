@@ -1,13 +1,20 @@
 <div align="center">
 
-<a href="https://sxpanel.org"><img src="https://raw.githubusercontent.com/sxPanel/.github/main/assets/profile-header.svg" width="100%" alt="sxPanel for FiveM and RedM | txAdmin → fxPanel → sxPanel" /></a>
+<a href="https://sxpanel.org"><picture>
+  <source media="(prefers-reduced-motion: no-preference)" srcset="https://raw.githubusercontent.com/sxPanel/.github/main/assets/profile-live.svg" />
+  <img src="https://raw.githubusercontent.com/sxPanel/.github/main/assets/profile-header.svg" width="100%" alt="sxPanel for FiveM and RedM | txAdmin → fxPanel → sxPanel" />
+</picture></a>
 
 ## A modern fork of txAdmin for FiveM and RedM
 
 **sxPanel** is an open-source fork of **fxPanel**, itself a fork of **txAdmin**.  
 It pairs a redesigned web dashboard with an in-game admin menu and works with your existing `txData`.
 
-**[Download sxPanel ↗](https://github.com/sxPanel/sxpanel/releases)** &nbsp; · &nbsp; **[Quick start](https://sxpanel.org/docs/quick-start)** &nbsp; · &nbsp; **[Docs](https://sxpanel.org/docs)** &nbsp; · &nbsp; **[Source code](https://github.com/sxPanel/sxpanel)** &nbsp; · &nbsp; **[Discord](https://discord.gg/hUM3pQeGFc)**
+<a href="https://github.com/sxPanel/sxpanel/releases"><img src="https://raw.githubusercontent.com/sxPanel/.github/main/assets/download.svg" alt="Download" height="46" /></a>
+<a href="https://sxpanel.org/docs/quick-start"><img src="https://raw.githubusercontent.com/sxPanel/.github/main/assets/start.svg" alt="Quick start" height="46" /></a>
+<a href="https://sxpanel.org/docs"><img src="https://raw.githubusercontent.com/sxPanel/.github/main/assets/docs.svg" alt="Docs" height="46" /></a>
+<a href="https://github.com/sxPanel/sxpanel"><img src="https://raw.githubusercontent.com/sxPanel/.github/main/assets/source.svg" alt="Source" height="46" /></a>
+<a href="https://discord.gg/hUM3pQeGFc"><img src="https://raw.githubusercontent.com/sxPanel/.github/main/assets/discord.svg" alt="Discord" height="46" /></a>
 
 </div>
 
