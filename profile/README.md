@@ -71,11 +71,11 @@ Switching between the two? Our [sxp-fxm converter](https://github.com/sxPanel/sx
 <sub>Lead developer</sub>
 </td>
 <td align="center" width="240">
-<strong>James</strong><br />
+<a href="https://github.com/CrayFishFM"><img src="https://github.com/CrayFishFM.png?size=144" width="64" height="64" alt="CrayFishFM" /><br /><strong>@CrayFishFM</strong></a><br />
 <sub>Code review, testing &amp; fixes</sub>
 </td>
 <td align="center" width="240">
-<strong>LJ</strong><br />
+<a href="https://github.com/xSireLJ"><img src="https://github.com/xSireLJ.png?size=144" width="64" height="64" alt="xSireLJ" /><br /><strong>@xSireLJ</strong></a><br />
 <sub>Server testing &amp; feature ideas</sub>
 </td>
 </tr>
